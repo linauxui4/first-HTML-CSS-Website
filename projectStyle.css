@@ -1,0 +1,155 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FDEEF4; /* Baby Pink */
+  text-align: center;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+main {
+  flex-grow: 1;
+}
+
+#wrapper {
+  min-width: 700px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Styling */
+header {
+  height: 150px;
+}
+
+header h1 {
+  color: #D10071; /* لون عنوان المين */
+  font-size: 3rem;
+  padding: 10px;
+  font-family: 'Great Vibes', cursive;
+}
+
+/* Navbar Styling */
+nav {
+  background-color: #FCE4EC; /* Baby Pink */
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: #556B2F; /* Olive Green */
+  text-decoration: none;
+  font-size: 1.2em;
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #FFD1DC; /* Lighter Pink on Hover */
+}
+
+/* Main Section */
+main {
+  padding: 20px;
+  background-color: #FADADD; /* Baby Pink Section */
+  width: 90%;
+  margin: 20px auto;
+  flex-grow:1;
+}
+
+main h2 {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+main p {
+  text-align: left;
+  line-height: 1.6;
+}
+
+main h4 {
+  background-color: transparent;
+  font-size: 1.2em;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+/* Contact Page Styling */
+.container {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+.box {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  width: 40%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: #FCE4EC; /* Box Background */
+
+}
+
+.box h2 {
+  color: #D10071; /* Main Title Color */
+  text-align: center;
+
+}
+
+.contact-info {
+  color: #556B2F; /* Olive Green */
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Footer Styling */
+footer {
+  background-color: #FADADD; /* Footer Background */
+  color: #D10071; /* Footer Text */
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8em;
+  
+  width: 100%; /* عشان الفوتر ينزل تحت اخر البيج */
+  border-radius: 5px;
+  margin-top: 20px; /* إعشان افصلو عن المحتوى */
+}
+
+img[src*="LayanPhoto"] {
+    width: 250px; /* غيري الحجم حسب رغبتك */
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+
+html, body {
+    height: 90%;
+}
+
+#wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 5;
+}
+
